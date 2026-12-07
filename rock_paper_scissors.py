@@ -12,7 +12,7 @@ lose = 0
 tie = 0
 
 while user_chance >0:
-                  user_choice = input("Enter your choice: ")
+                  user_choice = input("Enter your choice: ").lower()
                   # selects one of the elements from the list provided
                   selection = random.choice(elements)
 
